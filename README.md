@@ -31,7 +31,7 @@ PhoenixViewer는 **이 페이지에서만 배포합니다.** 블로그, 카페, 
 ### 정품 확인 방법
 - 받은 파일의 SHA-256 값을 각 버전 안내에 적힌 값과 비교합니다. PowerShell에서 아래처럼 입력합니다.
   ```powershell
-  Get-FileHash .\PhoenixViewer-1.3.7.zip -Algorithm SHA256
+  Get-FileHash .\PhoenixViewer-1.3.8.zip -Algorithm SHA256
   ```
 - 안드로이드판은 같은 서명의 앱만 덮어 설치됩니다. 기존 앱 위에 설치되지 않는다면 다른 사람이 만든 파일일 수 있습니다.
 
